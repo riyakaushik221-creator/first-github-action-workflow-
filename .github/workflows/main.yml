@@ -1,0 +1,13 @@
+name: Riya kaushik
+
+on:
+push:
+branches: [ main]
+
+jobs:
+demo:
+runs-on: ubantu-latest
+
+steps:
+ - name-Greeting
+run:echo "hello from riya"
